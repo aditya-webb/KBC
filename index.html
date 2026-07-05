@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KBC - Kaun Banega Crorepati</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <header>
+            <h1>KAUN BANEGA CROREPATI</h1>
+            <div id="prize-display">Current Prize: ₹0</div>
+        </header>
+
+        <main class="quiz-area">
+            <div id="question-box">
+                <p id="question-text">Loading question...</p>
+            </div>
+
+            <div class="options-container">
+        <button class="option-btn" id="btn-0" onclick="selectOption(0)">A: <span id="opt-0"></span></button>
+                 <button class="option-btn" id="btn-1" onclick="selectOption(1)">B: <span id="opt-1"></span></button>
+    <button class="option-btn" id="btn-2" onclick="selectOption(2)">C: <span id="opt-2"></span></button>
+                    <button class="option-btn" id="btn-3" onclick="selectOption(3)">D: <span id="opt-3"></span></button>
+            </div>
+        </main>
+<aside class="sidebar">
+            <h3>Money Won</h3>
+            <ul id="money-list">
+                </ul>
+            <button id="quit-btn" onclick="quitGame()">Quit & Take Money</button>
+        </aside>
+    </div>
+
+    <div id="win-modal" class="modal hidden">
+        <div class="modal-content">
+            <h2> CONGRATULATIONS! </h2>
+            <p>You have successfully passed the verification and become a</p>
+            <h1 class="highlight">CROREPATI</h1>
+            <div class="certificate">
+                <p>This certifies that the player has answered all questions correctly in the KBC simulator.</p>
+                <h3>Prize Verified: ₹1,00,00,000</h3>
+            </div>
+            <button onclick="restartGame()">Play Again</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
